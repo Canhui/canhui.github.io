@@ -23,8 +23,6 @@ author_profile: true
 
 ---
 
-# 2026-2027, Semester 1
-
 **数据结构，境内本科生（Data Structures）**, 64 lecture hours
 
 *Department of Computer Science and Technology, Huaqiao University (Xiamen), Autumn Semester, 2026 Autumn*
