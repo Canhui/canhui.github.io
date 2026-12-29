@@ -64,6 +64,8 @@ Recent news
 Academic activities
 ======
 
+[26 Dec 2026] Congratulations to Mr. Jiabin Lin and Mrs. Shiying Xie for the Third Prize of [2026 Fujian Province Data Security Competition for University Students](https://fj-std-dsc.saichacha.com/), Fuzhou, Fujian, China.
+
 [21 Nov 2026] Participate in the [2026 CCF ChinaNet](https://conf.ccf.org.cn/web/html7/HYJS.html?channelId=8505bf22321d423a966b42802e74ae60&globalId=m1528828373181272064178454268842), Xiamen, Fujian, China.
 
 [30 Oct 2026] Participate in the [2026 CCF Computility Seminar](https://conf.ccf.org.cn/web/api/m1554446266732253184179065047020.action), Jinan, Shandong, China.
