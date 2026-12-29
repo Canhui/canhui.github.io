@@ -17,6 +17,8 @@ Canhui Wang is currently a Lecturer (Research & Teaching) with Network and Infor
 Recent news
 ======
 
+<span style="color:red"> \[26 Dec 2026\] </span> Congratulations to Mr. Jiabin Lin and Mrs. Shiying Xie for the Third Prize of [2026 Fujian Province Data Security Competition for University Students](https://fj-std-dsc.saichacha.com/).
+
 <span style="color:red"> \[30 Aug 2026\] </span> A paper "Client-Driven Performance Model of Hyperledger Fabric Blockchain via Phase Decomposition" has been accepted by *IEEE Transactions on Network Science and Engineering* (<span style="color:blue">SCI-Index, CAS Zone 2, JCR Q1, IF 7.9</span>).
 
 <span style="color:red"> \[15 Jul 2025\] </span> A research project supported by [Huaqiao University Research Startup Funds](https://kyy.hqu.edu.cn/) under Grant 25BS127.
@@ -63,8 +65,6 @@ Recent news
 
 Academic activities
 ======
-
-[26 Dec 2026] Congratulations to Mr. Jiabin Lin and Mrs. Shiying Xie for the Third Prize of [2026 Fujian Province Data Security Competition for University Students](https://fj-std-dsc.saichacha.com/), Fuzhou, Fujian, China.
 
 [21 Nov 2026] Participate in the [2026 CCF ChinaNet](https://conf.ccf.org.cn/web/html7/HYJS.html?channelId=8505bf22321d423a966b42802e74ae60&globalId=m1528828373181272064178454268842), Xiamen, Fujian, China.
 
