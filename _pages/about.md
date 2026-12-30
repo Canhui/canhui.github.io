@@ -13,11 +13,10 @@ redirect_from:
 
 Canhui Wang is currently a Lecturer (Research & Teaching) with Network and Information Security, the Department of Computer Science and Technology, Huaqiao University, Xiamen. He is also affiliated with [Xiamen Key Laboratory of Data Security and Blockchain Technology](https://dsbt.hqu.edu.cn/), and [Key Laboratory of Computer Vision and Machine Learning of Fujian Provincial Universities](https://www.x-mol.com/groups/LabCVML). Before that, he was a senior engineer, with a full sponsorship by Research Talent Hub, Innovation and Technology Fund (RTH-ITF), on the Applied Cryptosystems, Trust and AI technologies Team, ASTRI Security Lab, Hong Kong Applied Science and Technology Research Institute (ASTRI), Hong Kong, under the direction of [Dr. Eric P. F. Lam](https://www.linkedin.com/in/peifunglam2/). He received his Ph.D. degree in computer science from Hong Kong Baptist University, Hong Kong, under the supervision of [Prof. Xiaowen Chu](https://www.linkedin.com/in/xiaowen-chu-477b9120/), in 2023; and B.Eng. degree in software engineering from Shandong University, Jinan, China, in 2016. His current research interests include networking, security, and distributed systems. He is a member of IEEE. 
 
-
 Recent news
 ======
 
-<span style="color:red"> \[26 Dec 2026\] </span> Congratulations to Mr. Jiabin Lin and Mrs. Shiying Xie for the Third Prize of [2026 Fujian Province Data Security Competition for University Students](https://fj-std-dsc.saichacha.com/).
+<span style="color:red"> \[26 Dec 2026\] </span> Congratulations to Mr. Jiabin Lin and Ms. Shiying Xie for the Third Prize of [2026 Fujian Province Data Security Competition for University Students](https://fj-std-dsc.saichacha.com/).
 
 <span style="color:red"> \[30 Aug 2026\] </span> A paper "Client-Driven Performance Model of Hyperledger Fabric Blockchain via Phase Decomposition" has been accepted by *IEEE Transactions on Network Science and Engineering* (<span style="color:blue">SCI-Index, CAS Zone 2, JCR Q1, IF 7.9</span>).
 
